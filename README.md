@@ -70,19 +70,16 @@ This project showcases my ability to:
 
 ## 📸 Additional Screenshots
 
-<p align="center">
-  <img src="screenshot1.png" width="420">
-  <img src="screenshot2.png" width="420">
-</p>
+[Link to my dashboard](https://app.powerbi.com/view?r=eyJrIjoiOGFkYThmZGMtZTU0Mi00MmE0LTgzMmItNTgzOTk1OWYyZWVjIiwidCI6IjNlYTdjMTI4LWM2MDEtNDQ3OS1hMDAzLWUxNGQwMGMwYjVjYiJ9)
+<img width="1438" height="721" alt="image" src="https://github.com/user-attachments/assets/4147b642-a99f-42dc-b657-d6797293b402" />
 
-<img width="1805" height="993" alt="image" src="https://github.com/user-attachments/assets/85714748-b2b6-4711-9a93-1e2160996b87" />
-<img width="630" height="376" <img width="1237" height="724" alt="Screenshot 2026-02-11 164243" src="https://github.com/user-attachments/assets/1c54eafb-a539-418d-956c-edee482ad22c" />
+[Link to my dashboard](https://app.powerbi.com/view?r=eyJrIjoiNmNkMjY5OTctMzQ3ZS00ODZkLWFlYTMtNTg5OWRjYzlkYjBhIiwidCI6IjNlYTdjMTI4LWM2MDEtNDQ3OS1hMDAzLWUxNGQwMGMwYjVjYiJ9)
+<img width="896" height="725" alt="image" src="https://github.com/user-attachments/assets/07f84067-db5c-4d79-96b2-80d2447d58d9" />
 
-<img width="969" height="612" alt="image" src="https://github.com/user-attachments/assets/45a0cf16-7491-4a16-90e8-2a0f5cf8fc5f" />
-<img width="827" height="469" alt="image" src="https://github.com/user-attachments/assets/ae933635-9fd5-4023-b9fd-50750a7a49f0" />
-<img width="803" height="271" alt="image" src="https://github.com/user-attachments/assets/0b4962ef-53a7-4292-ac11-0a377ff4afec" />
 
-<img width="714" height="405" alt="image" src="https://github.com/user-attachments/assets/713e69cc-c60b-48d2-a9eb-b44efd96faa0" />
+
+[Link to my dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTE2NDNmOWUtNzZhNC00OWU4LWE4NmYtMGQwMWNjYzg3YzMyIiwidCI6IjNlYTdjMTI4LWM2MDEtNDQ3OS1hMDAzLWUxNGQwMGMwYjVjYiJ9)
+<img width="1297" height="741" alt="image" src="https://github.com/user-attachments/assets/7c52d5f0-b5b3-4d56-a73d-4d1a3b40c0b1" />
 
 
 
