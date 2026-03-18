@@ -22,7 +22,7 @@ The dashboard highlights key trends in sales, profit, customer behaviour, and pr
 
 • 	Built a structured, reliable data model ready for reporting
 
-# 📐 Data Modelling & DAX
+### 📐 Data Modelling & DAX
 
 • 	Created calculated columns for segmentation and categorisation
 
@@ -38,7 +38,7 @@ The dashboard highlights key trends in sales, profit, customer behaviour, and pr
 
 • 	Built relationships between tables to support accurate, dynamic reporting
 
-# 📊 Visualisation & Dashboard Design
+### 📊 Visualisation & Dashboard Design
 
 The dashboard includes a range of visuals to explore sales performance from multiple angles:
 
@@ -52,7 +52,7 @@ The dashboard includes a range of visuals to explore sales performance from mult
 
 • 	Slicers and filters for interactive, user‑driven exploration
 
-# 🎨 Data Storytelling
+### 🎨 Data Storytelling
 
 • 	Designed a clean, intuitive layout to guide users through insights
 
@@ -62,7 +62,7 @@ The dashboard includes a range of visuals to explore sales performance from mult
 
 • 	Presented insights in a way that supports strategic decision‑making
 
-# 🎓 Key Learning Outcomes
+### 🎓 Key Learning Outcomes
 
 Through this project, I strengthened my ability to:
 
@@ -78,7 +78,7 @@ Through this project, I strengthened my ability to:
 
 • 	Create interactive reports that allow users to explore data independently
 
-# 🧰 Tools Used
+### 🧰 Tools Used
 
 • 	Power BI Desktop – data modelling, DAX, and dashboard creation
 
@@ -121,16 +121,21 @@ This project showcases my ability to:
 
 # 📸 Additional Screenshots
 
-[Link to my dashboard](https://app.powerbi.com/view?r=eyJrIjoiOGFkYThmZGMtZTU0Mi00MmE0LTgzMmItNTgzOTk1OWYyZWVjIiwidCI6IjNlYTdjMTI4LWM2MDEtNDQ3OS1hMDAzLWUxNGQwMGMwYjVjYiJ9)
-<img width="1438" height="721" alt="image" src="https://github.com/user-attachments/assets/4147b642-a99f-42dc-b657-d6797293b402" />
+  [Link to my dashboard](https://app.powerbi.com/view?r=eyJrIjoiOGFkYThmZGMtZTU0Mi00MmE0LTgzMmItNTgzOTk1OWYyZWVjIiwidCI6IjNlYTdjMTI4LWM2MDEtNDQ3OS1hMDAzLWUxNGQwMGMwYjVjYiJ9)
+  
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/4147b642-a99f-42dc-b657-d6797293b402" />
 
-[Link to my dashboard](https://app.powerbi.com/view?r=eyJrIjoiNmNkMjY5OTctMzQ3ZS00ODZkLWFlYTMtNTg5OWRjYzlkYjBhIiwidCI6IjNlYTdjMTI4LWM2MDEtNDQ3OS1hMDAzLWUxNGQwMGMwYjVjYiJ9)
-<img width="896" height="725" alt="image" src="https://github.com/user-attachments/assets/07f84067-db5c-4d79-96b2-80d2447d58d9" />
+  [Link to my dashboard](https://app.powerbi.com/view?r=eyJrIjoiNmNkMjY5OTctMzQ3ZS00ODZkLWFlYTMtNTg5OWRjYzlkYjBhIiwidCI6IjNlYTdjMTI4LWM2MDEtNDQ3OS1hMDAzLWUxNGQwMGMwYjVjYiJ9)
+  
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/07f84067-db5c-4d79-96b2-80d2447d58d9" />
 
 
+
+  
+  
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/7c52d5f0-b5b3-4d56-a73d-4d1a3b40c0b1" />
 
 [Link to my dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTE2NDNmOWUtNzZhNC00OWU4LWE4NmYtMGQwMWNjYzg3YzMyIiwidCI6IjNlYTdjMTI4LWM2MDEtNDQ3OS1hMDAzLWUxNGQwMGMwYjVjYiJ9)
-<img width="1297" height="741" alt="image" src="https://github.com/user-attachments/assets/7c52d5f0-b5b3-4d56-a73d-4d1a3b40c0b1" />
 
 
 
