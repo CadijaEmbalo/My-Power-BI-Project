@@ -131,11 +131,12 @@ This project showcases my ability to:
 
 
 
-  
+
+  [Link to my dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTE2NDNmOWUtNzZhNC00OWU4LWE4NmYtMGQwMWNjYzg3YzMyIiwidCI6IjNlYTdjMTI4LWM2MDEtNDQ3OS1hMDAzLWUxNGQwMGMwYjVjYiJ9)
   
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/7c52d5f0-b5b3-4d56-a73d-4d1a3b40c0b1" />
 
-[Link to my dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTE2NDNmOWUtNzZhNC00OWU4LWE4NmYtMGQwMWNjYzg3YzMyIiwidCI6IjNlYTdjMTI4LWM2MDEtNDQ3OS1hMDAzLWUxNGQwMGMwYjVjYiJ9)
+
 
 
 
